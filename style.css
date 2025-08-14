@@ -1,0 +1,40 @@
+.nav-link{
+   color:#5E3BEE;
+}
+.btn-text1{
+   border-color: #5E3BEE;
+   color: #5E3BEE;
+   
+}
+.text1{
+   color: #5E3BEE;
+}
+.btn-text2{
+   background-color: #5E3BEE;
+   color: #ffffff;
+}
+.image1{
+   
+   width: 375px;
+height: 350px;
+
+border-radius: 8px;
+
+}
+.button{
+   border-left: none; 
+   border-top: none;
+    border-right: none;
+  border-color: #5E3BEE;
+   
+}
+.image2{
+   width: 170px;
+   margin-top: 15px;
+}
+.image3{
+   width: 150px;
+}
+.text3{
+   margin-top: 20px;
+}
